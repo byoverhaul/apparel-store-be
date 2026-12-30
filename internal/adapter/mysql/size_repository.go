@@ -3,7 +3,7 @@ package mysqladapter
 import (
 	"context"
 
-	appsize "github.com/rifkifajarramadhani/golang-clean-architecture/internal/size"
+	appsize "github.com/byoverhaul/golang-clean-architecture/internal/size"
 )
 
 func (r *SizeRepository) List(ctx context.Context) ([]appsize.Size, error) {

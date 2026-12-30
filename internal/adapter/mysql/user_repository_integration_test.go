@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/google/uuid"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 	gormmysql "gorm.io/driver/mysql"
 	"gorm.io/gorm"
 )

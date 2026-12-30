@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 	"github.com/hibiken/asynq"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
 )
 
 type Dispatcher struct {

@@ -6,8 +6,8 @@ import (
 	"log/slog"
 	"strconv"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/order"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/order"
 )
 
 type OrderService interface {

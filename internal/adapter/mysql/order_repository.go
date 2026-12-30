@@ -5,7 +5,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/order"
+	"github.com/byoverhaul/golang-clean-architecture/internal/order"
 	"gorm.io/gorm"
 )
 

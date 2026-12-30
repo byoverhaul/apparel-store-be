@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
 )
 
 func TestLoggerWritesAndClosesFile(t *testing.T) {

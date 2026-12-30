@@ -7,7 +7,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 )
 
 type JobFactory func() queue.Job

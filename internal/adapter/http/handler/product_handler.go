@@ -5,9 +5,9 @@ import (
 	"log/slog"
 	"strconv"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/product"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/product"
 )
 
 type ProductService interface {

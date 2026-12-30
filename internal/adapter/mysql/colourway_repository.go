@@ -3,7 +3,7 @@ package mysqladapter
 import (
 	"context"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/colourway"
+	"github.com/byoverhaul/golang-clean-architecture/internal/colourway"
 )
 
 func (r *ColourwayRepository) List(ctx context.Context) ([]colourway.Colourway, error) {

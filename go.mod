@@ -1,4 +1,4 @@
-module github.com/rifkifajarramadhani/golang-clean-architecture
+module github.com/byoverhaul/golang-clean-architecture
 
 go 1.26.4
 

@@ -3,7 +3,7 @@ package mysqladapter
 import (
 	"context"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/brand"
+	"github.com/byoverhaul/golang-clean-architecture/internal/brand"
 )
 
 func (r *BrandRepository) List(ctx context.Context) ([]brand.Brand, error) {

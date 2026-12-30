@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	mysqldriver "github.com/go-sql-driver/mysql"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 )

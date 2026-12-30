@@ -1,7 +1,7 @@
 package bootstrap
 
 import (
-	mysqladapter "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/mysql"
+	mysqladapter "github.com/byoverhaul/golang-clean-architecture/internal/adapter/mysql"
 	"gorm.io/gorm"
 )
 

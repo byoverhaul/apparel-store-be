@@ -6,10 +6,10 @@ import (
 	"log/slog"
 	"net/url"
 
+	dto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/auth"
+	appauth "github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/gofiber/fiber/v3"
-	dto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/auth"
-	appauth "github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 )
 
 type AuthService interface {

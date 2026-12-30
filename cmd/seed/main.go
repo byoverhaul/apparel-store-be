@@ -8,9 +8,9 @@ import (
 	"log"
 	"os"
 
-	mysqladapter "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/mysql"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/catalogseed"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
+	mysqladapter "github.com/byoverhaul/golang-clean-architecture/internal/adapter/mysql"
+	"github.com/byoverhaul/golang-clean-architecture/internal/catalogseed"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
 )
 
 type catalogSeed struct {

@@ -12,7 +12,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/storage"
+	"github.com/byoverhaul/golang-clean-architecture/internal/storage"
 )
 
 const apiURL = "https://api.uploadthing.com"

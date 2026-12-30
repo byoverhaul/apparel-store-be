@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 )
 
 func TestWeightedQueueNamesAreStable(t *testing.T) {

@@ -8,12 +8,12 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/colourway"
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/price"
+	appsize "github.com/byoverhaul/golang-clean-architecture/internal/size"
+	"github.com/byoverhaul/golang-clean-architecture/internal/sku"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/colourway"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/price"
-	appsize "github.com/rifkifajarramadhani/golang-clean-architecture/internal/size"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/sku"
 )
 
 type skuServiceFake struct {

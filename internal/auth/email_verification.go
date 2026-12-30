@@ -3,7 +3,7 @@ package auth
 import (
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 )
 
 type EmailVerificationToken struct {

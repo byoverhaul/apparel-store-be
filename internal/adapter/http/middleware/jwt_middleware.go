@@ -4,9 +4,9 @@ import (
 	"context"
 	"strings"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 )
 
 type AccessTokenValidator interface {

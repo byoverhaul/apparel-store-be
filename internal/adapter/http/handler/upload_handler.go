@@ -8,9 +8,9 @@ import (
 	"mime/multipart"
 	"strings"
 
+	uploaddto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/upload"
+	"github.com/byoverhaul/golang-clean-architecture/internal/storage"
 	"github.com/gofiber/fiber/v3"
-	uploaddto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/upload"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/storage"
 )
 
 const (

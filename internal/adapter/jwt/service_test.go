@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
 )
 
 func TestServiceTokenTypesVersionsAndValidation(t *testing.T) {

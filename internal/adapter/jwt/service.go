@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/clock"
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/clock"
 )
 
 const (

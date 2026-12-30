@@ -12,17 +12,17 @@ import (
 	"syscall"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/handler"
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/router"
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/logging"
+	mysqladapter "github.com/byoverhaul/golang-clean-architecture/internal/adapter/mysql"
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/uploadthing"
+	"github.com/byoverhaul/golang-clean-architecture/internal/bootstrap"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/storage"
 	"github.com/gofiber/fiber/v3"
 	"github.com/gofiber/fiber/v3/middleware/cors"
 	"github.com/gofiber/fiber/v3/middleware/helmet"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/handler"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/router"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/logging"
-	mysqladapter "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/mysql"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/uploadthing"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/bootstrap"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/storage"
 )
 
 func main() {

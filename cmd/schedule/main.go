@@ -7,10 +7,10 @@ import (
 	"os"
 	"time"
 
-	mysqladapter "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/mysql"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/bootstrap"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/scheduler"
+	mysqladapter "github.com/byoverhaul/golang-clean-architecture/internal/adapter/mysql"
+	"github.com/byoverhaul/golang-clean-architecture/internal/bootstrap"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/scheduler"
 	"github.com/spf13/cobra"
 	"gorm.io/gorm"
 )

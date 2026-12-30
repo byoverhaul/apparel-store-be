@@ -13,8 +13,8 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/storage"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/storage"
 )
 
 type uploaderFake struct {

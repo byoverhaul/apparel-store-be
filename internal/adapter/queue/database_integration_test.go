@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
 	gormlogger "gorm.io/gorm/logger"

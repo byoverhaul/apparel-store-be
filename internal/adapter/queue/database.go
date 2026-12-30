@@ -12,11 +12,11 @@ import (
 	"sync"
 	"time"
 
+	appclock "github.com/byoverhaul/golang-clean-architecture/internal/clock"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 	mysqlDriver "github.com/go-sql-driver/mysql"
 	"github.com/google/uuid"
-	appclock "github.com/rifkifajarramadhani/golang-clean-architecture/internal/clock"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 )

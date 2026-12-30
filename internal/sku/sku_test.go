@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
 )
 
 type repositoryFake struct {

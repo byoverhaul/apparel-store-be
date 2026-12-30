@@ -4,12 +4,12 @@ import (
 	"log/slog"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/handler"
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/middleware"
+	"github.com/byoverhaul/golang-clean-architecture/internal/storage"
 	"github.com/gofiber/fiber/v3"
 	"github.com/gofiber/fiber/v3/middleware/limiter"
 	"github.com/google/uuid"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/handler"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/middleware"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/storage"
 )
 
 func Setup(app *fiber.App, users handler.UserService, auth handler.AuthService, merchandising handler.MerchandisingServices, orders handler.OrderService, tokens middleware.AccessTokenValidator, uploader storage.ImageUploader, logger *slog.Logger, storefrontURL ...string) {

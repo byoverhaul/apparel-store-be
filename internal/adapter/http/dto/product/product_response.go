@@ -1,13 +1,13 @@
 package dto
 
 import (
-	assetdto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/asset"
-	branddto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/brand"
-	categorydto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/category"
-	colourwaydto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/colourway"
-	pricedto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/price"
-	sizedto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/size"
-	skudto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/sku"
+	assetdto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/asset"
+	branddto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/brand"
+	categorydto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/category"
+	colourwaydto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/colourway"
+	pricedto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/price"
+	sizedto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/size"
+	skudto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/sku"
 )
 
 type ProductResponse struct {

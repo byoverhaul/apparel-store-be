@@ -4,9 +4,9 @@ import (
 	"context"
 	"log/slog"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/sku"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/sku"
 )
 
 type SKUService interface {

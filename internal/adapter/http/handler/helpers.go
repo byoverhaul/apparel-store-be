@@ -6,9 +6,9 @@ import (
 	"errors"
 	"io"
 
+	appauth "github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/gofiber/fiber/v3"
-	appauth "github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 )
 
 func bindJSON(c fiber.Ctx, destination any) error {

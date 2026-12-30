@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	appmail "github.com/rifkifajarramadhani/golang-clean-architecture/internal/mail"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	appmail "github.com/byoverhaul/golang-clean-architecture/internal/mail"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 )
 
 type maintenanceRepositoryFake struct{}

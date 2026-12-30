@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"net/url"
 
-	appmail "github.com/rifkifajarramadhani/golang-clean-architecture/internal/mail"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
+	appmail "github.com/byoverhaul/golang-clean-architecture/internal/mail"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 )
 
 type VerificationNotifier struct {

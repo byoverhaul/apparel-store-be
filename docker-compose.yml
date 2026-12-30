@@ -111,7 +111,7 @@ services:
   # mailpit is dev-only, so prod must point at a real SMTP host via .env.
   server-prod:
     profiles: [prod]
-    image: ghcr.io/rifkifajarramadhani/apparel-store-be:${IMAGE_TAG:-latest}
+    image: ghcr.io/byoverhaul/apparel-store-be:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: Dockerfile
@@ -160,7 +160,7 @@ services:
 
   worker-prod:
     profiles: [prod]
-    image: ghcr.io/rifkifajarramadhani/apparel-store-be:${IMAGE_TAG:-latest}
+    image: ghcr.io/byoverhaul/apparel-store-be:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: Dockerfile
@@ -182,7 +182,7 @@ services:
 
   scheduler-prod:
     profiles: [prod]
-    image: ghcr.io/rifkifajarramadhani/apparel-store-be:${IMAGE_TAG:-latest}
+    image: ghcr.io/byoverhaul/apparel-store-be:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: Dockerfile

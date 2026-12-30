@@ -10,10 +10,10 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	dto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/user"
+	appauth "github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/gofiber/fiber/v3"
-	dto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/user"
-	appauth "github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 )
 
 type authServiceFake struct{}

@@ -8,12 +8,12 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/brand"
+	"github.com/byoverhaul/golang-clean-architecture/internal/category"
+	"github.com/byoverhaul/golang-clean-architecture/internal/collection"
+	"github.com/byoverhaul/golang-clean-architecture/internal/colourway"
+	appsize "github.com/byoverhaul/golang-clean-architecture/internal/size"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/brand"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/category"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/collection"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/colourway"
-	appsize "github.com/rifkifajarramadhani/golang-clean-architecture/internal/size"
 )
 
 type brandServiceFake struct{ items []brand.Brand }

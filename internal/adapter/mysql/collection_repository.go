@@ -3,7 +3,7 @@ package mysqladapter
 import (
 	"context"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/collection"
+	"github.com/byoverhaul/golang-clean-architecture/internal/collection"
 )
 
 func (r *CollectionRepository) List(ctx context.Context) ([]collection.Collection, error) {

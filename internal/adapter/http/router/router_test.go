@@ -9,12 +9,12 @@ import (
 	"testing"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/handler"
+	appauth "github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/sku"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/handler"
-	appauth "github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/sku"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 )
 
 type usersFake struct {

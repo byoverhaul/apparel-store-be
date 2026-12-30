@@ -3,7 +3,7 @@ package mysqladapter
 import (
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/order"
+	"github.com/byoverhaul/golang-clean-architecture/internal/order"
 )
 
 type orderModel struct {

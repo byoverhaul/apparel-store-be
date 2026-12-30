@@ -4,9 +4,9 @@ import (
 	"errors"
 	"log/slog"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/product"
+	"github.com/byoverhaul/golang-clean-architecture/internal/sku"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/product"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/sku"
 )
 
 func writeMerchandisingError(c fiber.Ctx, logger *slog.Logger, err error) error {

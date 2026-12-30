@@ -40,8 +40,8 @@ jobs:
           target: production
           push: true
           tags: |
-            ghcr.io/rifkifajarramadhani/apparel-store-be:latest
-            ghcr.io/rifkifajarramadhani/apparel-store-be:${{ github.sha }}
+            ghcr.io/byoverhaul/apparel-store-be:latest
+            ghcr.io/byoverhaul/apparel-store-be:${{ github.sha }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 

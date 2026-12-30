@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/order"
+	"github.com/byoverhaul/golang-clean-architecture/internal/user"
 	"github.com/gofiber/fiber/v3"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/order"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/user"
 )
 
 type orderServiceFake struct {

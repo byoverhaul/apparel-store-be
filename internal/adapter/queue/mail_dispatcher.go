@@ -3,8 +3,8 @@ package queueinfra
 import (
 	"context"
 
-	appmail "github.com/rifkifajarramadhani/golang-clean-architecture/internal/mail"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
+	appmail "github.com/byoverhaul/golang-clean-architecture/internal/mail"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
 )
 
 type MailDispatcher struct {

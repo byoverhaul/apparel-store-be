@@ -6,14 +6,14 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/asset"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/brand"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/category"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/colourway"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/price"
-	appsize "github.com/rifkifajarramadhani/golang-clean-architecture/internal/size"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/sku"
+	"github.com/byoverhaul/golang-clean-architecture/internal/asset"
+	"github.com/byoverhaul/golang-clean-architecture/internal/brand"
+	"github.com/byoverhaul/golang-clean-architecture/internal/category"
+	"github.com/byoverhaul/golang-clean-architecture/internal/colourway"
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/price"
+	appsize "github.com/byoverhaul/golang-clean-architecture/internal/size"
+	"github.com/byoverhaul/golang-clean-architecture/internal/sku"
 )
 
 var (

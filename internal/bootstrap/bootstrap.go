@@ -5,15 +5,15 @@ import (
 	"log/slog"
 	"time"
 
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/cron"
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/jobs"
+	queueinfra "github.com/byoverhaul/golang-clean-architecture/internal/adapter/queue"
+	"github.com/byoverhaul/golang-clean-architecture/internal/adapter/smtp"
+	"github.com/byoverhaul/golang-clean-architecture/internal/auth"
+	"github.com/byoverhaul/golang-clean-architecture/internal/config"
+	"github.com/byoverhaul/golang-clean-architecture/internal/queue"
+	"github.com/byoverhaul/golang-clean-architecture/internal/scheduler"
 	"github.com/hibiken/asynq"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/cron"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/jobs"
-	queueinfra "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/queue"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/smtp"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/auth"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/config"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/queue"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/scheduler"
 	"gorm.io/gorm"
 )
 

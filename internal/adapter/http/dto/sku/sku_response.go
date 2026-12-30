@@ -1,10 +1,10 @@
 package dto
 
 import (
-	assetdto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/asset"
-	colourwaydto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/colourway"
-	pricedto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/price"
-	sizedto "github.com/rifkifajarramadhani/golang-clean-architecture/internal/adapter/http/dto/size"
+	assetdto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/asset"
+	colourwaydto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/colourway"
+	pricedto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/price"
+	sizedto "github.com/byoverhaul/golang-clean-architecture/internal/adapter/http/dto/size"
 )
 
 type SKUResponse struct {

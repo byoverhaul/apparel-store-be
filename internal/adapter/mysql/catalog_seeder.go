@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/catalogseed"
+	"github.com/byoverhaul/golang-clean-architecture/internal/catalogseed"
 	"gorm.io/gorm"
 )
 

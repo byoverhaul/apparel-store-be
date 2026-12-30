@@ -6,17 +6,17 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/asset"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/brand"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/category"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/collection"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/colourway"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/order"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/pagination"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/price"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/product"
-	appsize "github.com/rifkifajarramadhani/golang-clean-architecture/internal/size"
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/sku"
+	"github.com/byoverhaul/golang-clean-architecture/internal/asset"
+	"github.com/byoverhaul/golang-clean-architecture/internal/brand"
+	"github.com/byoverhaul/golang-clean-architecture/internal/category"
+	"github.com/byoverhaul/golang-clean-architecture/internal/collection"
+	"github.com/byoverhaul/golang-clean-architecture/internal/colourway"
+	"github.com/byoverhaul/golang-clean-architecture/internal/order"
+	"github.com/byoverhaul/golang-clean-architecture/internal/pagination"
+	"github.com/byoverhaul/golang-clean-architecture/internal/price"
+	"github.com/byoverhaul/golang-clean-architecture/internal/product"
+	appsize "github.com/byoverhaul/golang-clean-architecture/internal/size"
+	"github.com/byoverhaul/golang-clean-architecture/internal/sku"
 )
 
 func TestLookupResponseMappers(t *testing.T) {

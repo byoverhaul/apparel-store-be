@@ -3,7 +3,7 @@ package mysqladapter
 import (
 	"context"
 
-	"github.com/rifkifajarramadhani/golang-clean-architecture/internal/category"
+	"github.com/byoverhaul/golang-clean-architecture/internal/category"
 )
 
 func (r *CategoryRepository) List(ctx context.Context) ([]category.Category, error) {
